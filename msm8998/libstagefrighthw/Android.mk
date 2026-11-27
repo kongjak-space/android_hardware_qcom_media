@@ -17,14 +17,6 @@
 LOCAL_PATH := $(call my-dir)
 include $(CLEAR_VARS)
 
-#===============================================================================
-#             Deploy the headers that can be exposed
-#===============================================================================
-
-LOCAL_COPY_HEADERS_TO   := mm-core/omxcore
-LOCAL_COPY_HEADERS      := QComOMXMetadata.h \
-                           QComOMXPlugin.h
-
 LOCAL_SRC_FILES := \
     QComOMXPlugin.cpp                      \
 
@@ -42,7 +34,6 @@ LOCAL_CFLAGS += -Wall -Werror
 
 LOCAL_C_INCLUDES:= \
         frameworks/native/include/media/openmax \
-        $(TARGET_OUT_HEADERS)/mm-core/omxcore/ \
         frameworks/native/include/media/hardware
 
 LOCAL_SHARED_LIBRARIES :=       \
@@ -54,6 +45,9 @@ LOCAL_HEADER_LIBRARIES := \
         media_plugin_headers
 
 LOCAL_MODULE := libstagefrighthw
+LOCAL_LICENSE_KINDS := SPDX-license-identifier-Apache-2.0
+LOCAL_LICENSE_CONDITIONS := notice
+LOCAL_NOTICE_FILE := $(LOCAL_PATH)/NOTICE
 
 LOCAL_VENDOR_MODULE := true
 

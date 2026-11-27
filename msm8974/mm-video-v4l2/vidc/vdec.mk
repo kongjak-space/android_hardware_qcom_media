@@ -108,6 +108,8 @@ libmm-vdec-inc      += frameworks/av/include/media/stagefright
 
 LOCAL_PROPRIETARY_MODULE        := true
 LOCAL_MODULE                    := libOmxVdec
+LOCAL_LICENSE_KINDS             := SPDX-license-identifier-BSD
+LOCAL_LICENSE_CONDITIONS        := notice
 LOCAL_MODULE_TAGS               := optional
 LOCAL_CFLAGS                    := $(libOmxVdec-def)
 LOCAL_C_INCLUDES                += $(libmm-vdec-inc)
@@ -155,6 +157,8 @@ ifneq ($(filter msm8974 msm8610 msm8084 msm8952 msm8992 msm8994,$(TARGET_BOARD_P
 
 LOCAL_PROPRIETARY_MODULE        := true
 LOCAL_MODULE                    := libOmxVdecHevc
+LOCAL_LICENSE_KINDS             := SPDX-license-identifier-BSD
+LOCAL_LICENSE_CONDITIONS        := notice
 LOCAL_MODULE_TAGS               := optional
 LOCAL_CFLAGS                    := $(libOmxVdec-def)
 LOCAL_C_INCLUDES                += $(libmm-vdec-inc)
@@ -193,6 +197,8 @@ mm-vdec-test-inc    += $(vdec-inc)
 
 LOCAL_PROPRIETARY_MODULE        := true
 LOCAL_MODULE                    := mm-vdec-omx-test
+LOCAL_LICENSE_KINDS             := SPDX-license-identifier-BSD
+LOCAL_LICENSE_CONDITIONS        := notice
 LOCAL_MODULE_TAGS               := optional
 LOCAL_CFLAGS                    := $(libOmxVdec-def)
 LOCAL_C_INCLUDES                := $(mm-vdec-test-inc)
@@ -217,6 +223,8 @@ mm-vdec-drv-test-inc    += $(vdec-inc)
 
 LOCAL_PROPRIETARY_MODULE        := true
 LOCAL_MODULE                    := mm-video-driver-test
+LOCAL_LICENSE_KINDS             := SPDX-license-identifier-BSD
+LOCAL_LICENSE_CONDITIONS        := notice
 LOCAL_MODULE_TAGS               := optional
 LOCAL_CFLAGS                    := $(libOmxVdec-def)
 LOCAL_C_INCLUDES                := $(mm-vdec-drv-test-inc)
